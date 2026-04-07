@@ -1,0 +1,15 @@
+header {
+    text-align: center;
+    font-size: 60px;
+}
+
+textarea {
+    width: 100%;
+    height: calc(100vh - headerheight);
+    font-size: 45px;
+}
+
+body {
+    margin: 0;
+    overflow: hidden;
+}
